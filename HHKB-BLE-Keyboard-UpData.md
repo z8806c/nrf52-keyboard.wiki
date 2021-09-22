@@ -14,8 +14,15 @@
 
 <li>在“蓝牙固件”栏选择蓝牙核心固件
 <ul>
-<li>HHKB_V3固件</li>
-<li>HHKB_V4固件(增加多设备切换)</li>
+
+<li>
+
+[HHKB_V3固件](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/keyboard/hhkb-ble-v3/hex/nrf52_kbd_sign_with_sd.hex)</li>
+
+<li>
+
+[HHKB_V4固件(增加多设备切换)](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/keyboard/hhkb-ble-v4/hex/nrf52_kbd_sign_with_sd.hex)</li>
+
 </ul>
 </li>
 
