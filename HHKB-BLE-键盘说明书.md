@@ -5,12 +5,14 @@
 - 蓝牙主控为nRF52832
 - 拨动开关
 
+
 # 配置键盘与更改按键配置
 方式一:在线访问链接,先看网页帮助,安装对应的本地服务器
 https://keyboard.lotlab.icu/
 
 方式二:本地配置工具,无需网络(仅支持WIN)
 [Lkb_configurator](https://github.com/z8806c/nrf52-keyboard/blob/master/lkb_configurator/lkb_configurator_setup_1.0.2.0.exe)
+
 
 # 默认快捷键行为
 
