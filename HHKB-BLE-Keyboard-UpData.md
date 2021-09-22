@@ -2,6 +2,8 @@
 <ol>
 
 <li>打开烧录工具<code>wch_nrf_burner.exe</code>。</li>
+
+[wch_nrf_burner.exe](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/wch_nrf_burner_setup_1.2.1.1.exe)
 <li>直接通过USB连接键盘。<ul>
 <li>选择配置文件，一般为<code>nRF54系列(CH554)</code></li>
 <li>刷新当前设备列表，并下拉选择连接的键盘。</li>
