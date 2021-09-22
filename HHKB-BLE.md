@@ -93,7 +93,7 @@ https://keyboard.lotlab.icu/
 
 <tr>
 <td>白色</td>
-<td>无连接</td>
+<td>无任何连接</td>
 </tr>
 
 <tr>
