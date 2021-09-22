@@ -79,7 +79,25 @@ https://keyboard.lotlab.icu/
 </table>
 
 
-# 默认指示灯颜色表
+# RGB指示灯颜色表
+
+<table>
+
+<thead>
+<tr>
+<th>颜色</th>
+<th>状态</th>
+</tr>
+</thead>
+
+
+<tr>
+<td>白色</td>
+<td>键盘无连接</td>
+</tr>
+
+
+</table>
 
 白色■：无连接
 
