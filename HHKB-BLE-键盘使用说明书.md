@@ -49,6 +49,19 @@ https://keyboard.lotlab.icu/
 <td>在USB和无线同时工作时，可以切换有线/无线模式。</td>
 </tr>
 
+<tr>
+<td>切换蓝牙设备</td>
+<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>Q</kbd>/<kbd>W</kbd>/<kbd>E</kbd></td>
+<td>可以在已绑定的蓝牙设备之间进行切换，<kbd>Q</kbd>/<kbd>W</kbd>/<kbd>E</kbd>代表不同蓝牙连接通道</td>
+</tr>
+
+
+<tr>
+<td>重启蓝牙广播</td>
+<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>R</kbd></td>
+<td>重新开启蓝牙广播，用于切换设备后进行绑定。</td>
+</tr>
+
 
 <tr>
 <td>清空当前蓝牙绑定</td>
@@ -57,43 +70,14 @@ https://keyboard.lotlab.icu/
 </tr>
 
 <tr>
-<td>重启蓝牙广播</td>
-<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>R</kbd></td>
-<td>重新开启蓝牙广播，用于切换设备后进行绑定。</td>
+<td>输出电量</td>
+<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>H</kbd></td>
+<td>通过键盘输出当前键盘剩余电量。可能无法达到 100% 或者 数值有所波动，这是正常现象。</td>
 </tr>
-
-<tr>
-<td>切换蓝牙设备</td>
-<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>Q</kbd>/<kbd>W</kbd>/<kbd>E</kbd></td>
-<td>可以在已绑定的蓝牙设备之间进行切换，<kbd>Q</kbd>/<kbd>W</kbd>/<kbd>E</kbd>代表不同蓝牙连接通道</td>
-</tr>
-
 
 
 </table>
 
-开机
-- Space + U 
-
-手动休眠¶
-- Lshift + Rshift + P
-
-有线 / 无线状态切换¶
-- Lshift + Rshift + M
-
-清空当前蓝牙绑定¶
-- Lshift + Rshift + O
-
-重启蓝牙广播¶
-- Lshift + Rshift + R
-
-切换蓝牙设备¶
-- Lshift + Rshift + Q / W / E 
-Q/W/E代表不同蓝牙连接通道
-
-输出电量¶
-- Lshift + Rshift + H
-电量百分比可能无法达到 100% 或者 数值有所波动，这是正常现象
 
 # 默认指示灯颜色表
 
