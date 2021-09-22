@@ -27,6 +27,21 @@ https://keyboard.lotlab.icu/
 <th>功能说明</th>
 </tr>
 </thead>
+
+<tr>
+<td>休眠</td>
+<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>P</kbd></td>
+<td>手动进入休眠模式，按任意键可以唤醒。</td>
+</tr>
+
+
+
+
+
+
+
+
+
 </table>
 
 开机
