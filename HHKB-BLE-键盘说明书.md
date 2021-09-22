@@ -29,6 +29,12 @@ https://keyboard.lotlab.icu/
 </thead>
 
 <tr>
+<td>开机</td>
+<td><kbd>Space</kbd>+<kbd>U</kbd></td>
+<td>手动休眠后需要组合键开机。插入USB也可以唤醒设备。</td>
+</tr>
+
+<tr>
 <td>休眠</td>
 <td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>P</kbd></td>
 <td>手动进入休眠模式，按任意键可以唤醒。</td>
