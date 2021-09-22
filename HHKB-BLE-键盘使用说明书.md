@@ -15,7 +15,7 @@ https://keyboard.lotlab.icu/
 [Lkb_configurator](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/lkb_configurator/lkb_configurator_setup_1.0.2.0.exe)
 (无需网络,仅支持WIN)
 
-# 默认行为
+# 系统功能按键说明
 在没有USB接入时，按键空闲15秒进入慢速扫描状态，600秒自动进入休眠。
 自动休眠后按任意按键即可唤醒；手动休眠后需要组合键开机，插入USB也可以唤醒设备。
 
