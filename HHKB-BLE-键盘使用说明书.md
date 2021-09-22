@@ -123,9 +123,3 @@ https://keyboard.lotlab.icu/
 
 
 </table>
-
-
-
-
-
-# 绑定设备
