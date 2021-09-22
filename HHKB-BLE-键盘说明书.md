@@ -10,12 +10,8 @@
 
 https://keyboard.lotlab.icu/
 
-方式二:配置工具,无需网络(仅支持WIN)
-
-
-lkb_configurator_setup.exe
-
-工具下载:https://pan.baidu.com/s/12NQSgaQLXguG4G-IagCOcQ 提取码: af8r
+方式二:本地配置工具,无需网络(仅支持WIN)
+[Lkb_configurator](https://github.com/z8806c/nrf52-keyboard/blob/master/lkb_configurator/lkb_configurator_setup_1.0.2.0.exe)
 
 # 默认快捷键行为
 
