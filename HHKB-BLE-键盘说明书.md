@@ -4,7 +4,7 @@
 - Type-C接口
 - 一个拨动开关用于断开锂电池(日常使用键盘常开，如果碰到无法解决的问题，可以尝试关闭打开一次)
 
-############ 配置键盘与更改按键配置
+# 配置键盘与更改按键配置
 方式一:在线访问链接,先看网页帮助,安装对应的本地服务器
 https://keyboard.lotlab.icu/
 
@@ -12,7 +12,7 @@ https://keyboard.lotlab.icu/
 lkb_configurator_setup.exe
 工具下载:https://pan.baidu.com/s/12NQSgaQLXguG4G-IagCOcQ 提取码: af8r
 
-############ 默认快捷键行为
+# 默认快捷键行为
 
 开机¶
 - Space + U 
