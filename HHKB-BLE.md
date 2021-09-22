@@ -85,7 +85,7 @@ https://keyboard.lotlab.icu/
 
 <thead>
 <tr>
-<td>白色</td>
+<td>颜色</td>
 <th>状态</th>
 </tr>
 </thead>
