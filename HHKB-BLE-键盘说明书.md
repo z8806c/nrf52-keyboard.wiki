@@ -19,7 +19,7 @@ https://keyboard.lotlab.icu/
 在没有USB接入时，按键空闲15秒进入慢速扫描状态，600秒自动进入休眠。
 自动休眠后按任意按键即可唤醒；手动休眠后需要组合键开机。插入USB也可以唤醒设备。
 
-
+<table>
 <thead>
 <tr>
 <th>功能</th>
@@ -27,7 +27,7 @@ https://keyboard.lotlab.icu/
 <th>功能说明</th>
 </tr>
 </thead>
-
+</table>
 
 开机
 - Space + U 
