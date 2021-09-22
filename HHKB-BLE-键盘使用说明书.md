@@ -50,7 +50,23 @@ https://keyboard.lotlab.icu/
 </tr>
 
 
+<tr>
+<td>清空当前蓝牙绑定</td>
+<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>O</kbd></td>
+<td>清空当前蓝牙设备绑定信息。仅清空当前设备，其余绑定设备不会清空。</td>
+</tr>
 
+<tr>
+<td>重启蓝牙广播</td>
+<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>R</kbd></td>
+<td>重新开启蓝牙广播，用于切换设备后进行绑定。</td>
+</tr>
+
+<tr>
+<td>切换蓝牙设备</td>
+<td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>Q</kbd>/<kbd>W</kbd>/<kbd>E</kbd></td>
+<td>可以在已绑定的蓝牙设备之间进行切换，<kbd>Q</kbd>/<kbd>W</kbd>/<kbd>E</kbd>代表不同蓝牙连接通道</td>
+</tr>
 
 
 
