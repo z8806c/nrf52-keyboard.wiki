@@ -118,7 +118,7 @@ https://keyboard.lotlab.icu/
 
 <tr>
 <td>紫色</td>
-<td>休眠</td>
+<td>设备休眠</td>
 </tr>
 
 
