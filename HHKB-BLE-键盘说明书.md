@@ -11,7 +11,10 @@
 https://keyboard.lotlab.icu/
 
 方式二:配置工具,无需网络(仅支持WIN)
+
+
 lkb_configurator_setup.exe
+
 工具下载:https://pan.baidu.com/s/12NQSgaQLXguG4G-IagCOcQ 提取码: af8r
 
 # 默认快捷键行为
