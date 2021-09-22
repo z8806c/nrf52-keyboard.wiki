@@ -4,8 +4,8 @@
 <li>打开烧录工具</ul>
 
 [wch_nrf_burner.exe](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-2bf4127f3da974243161/wch_nrf_burner_setup_1.2.1.1.exe)
-<li>直接通过USB连接键盘。
-<ul>
+<li>直接通过USB连接键盘。<ul>
+
 <li>选择配置文件，一般为<code>nRF54系列(CH554)</code></li>
 <li>刷新当前设备列表，并下拉选择连接的键盘。</li>
 <li>当前设备列表中<code>CMSIS-DAP - HTKB Rev.0</code> 选项。</li>
