@@ -17,11 +17,11 @@
 
 <li>
 
-[HHKB_V3固件](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/keyboard/hhkb-ble-v3/hex/nrf52_kbd_sign_with_sd.hex)</li>
+[HHKB_V3固件](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-5b0a87ba98dc27621158/nrf52_kbd_sign_with_sd.hex)</li>
 
 <li>
 
-[HHKB_V4固件(增加多设备切换)](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/keyboard/hhkb-ble-v4/hex/nrf52_kbd_sign_with_sd.hex)</li>
+[HHKB_V4固件(增加多设备切换)](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-aa9689d787373f7ecf62/nrf52_kbd_sign_with_sd.hex)</li>
 
 </ul>
 </li>
