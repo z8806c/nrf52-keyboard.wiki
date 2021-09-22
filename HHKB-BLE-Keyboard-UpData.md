@@ -1,7 +1,7 @@
 # 蓝牙固件更新教程
 <ol>
 
-<li>打开烧录工具</li>
+<li>打开烧录工具</ul>
 
 [wch_nrf_burner.exe](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-2bf4127f3da974243161/wch_nrf_burner_setup_1.2.1.1.exe)
 <li>直接通过USB连接键盘。
