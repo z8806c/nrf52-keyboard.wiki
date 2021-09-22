@@ -46,7 +46,7 @@ https://keyboard.lotlab.icu/
 <tr>
 <td>有线/无线切换</td>
 <td><kbd>Lshift</kbd>+<kbd>Rshift</kbd>+<kbd>M</kbd></td>
-<td>在USB有线和无线同时工作时，可以切换有线/无线连接模式。
+<td>在USB和无线同时工作时，可以切换有线/无线模式。
 如未同时使用USB有线和无线，按键无效。</td>
 </tr>
 
