@@ -33,6 +33,7 @@
 <li>烧录完成后，在当前设备列表中查看固件版本号，确认是否刷入成功。</li>
 
 
+![刷入成功](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-fe3170baf1db0766387a/HHKB_V4.png)
 
 </ol>
 
