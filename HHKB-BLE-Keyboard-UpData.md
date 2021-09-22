@@ -1,4 +1,4 @@
-# 升级说明
+# 固件更新教程
 <ol>
 
 <li>打开烧录工具<code>wch_nrf_burner.exe</code>。</li>
