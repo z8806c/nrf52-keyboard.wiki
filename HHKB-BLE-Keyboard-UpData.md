@@ -36,11 +36,11 @@
 
 
 
-### 刷入错误固件或固件出现异常。
+### 刷入错误固件重置蓝牙固件。
 
 > 参照蓝牙固件更新教程先刷入蓝牙引导文件
 > [nrf52_bootloader](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_bootloader.hex)</code>(勾选擦拭蓝牙固件)。
 > 再刷入蓝牙核心文件
 > [HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)
 
-### 重置USB固件
+### 配置工具无法识别键盘
