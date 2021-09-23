@@ -8,7 +8,7 @@
 
 # 配置键盘与更改按键配置
 方式一：在线配置
-https://keyboard.lotlab.icu/
+https://keyboard.lotlab.org/
 (先看帮助,安装对应的本地服务器)
 
 方式二：本地配置工具
