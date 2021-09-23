@@ -44,3 +44,4 @@
 > [HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)
 
 ### 配置工具无法识别键盘
+1. 必须开启客户端：[lkb-configurator-server](https://eyun.baidu.com/s/3c3X2Zmw)
