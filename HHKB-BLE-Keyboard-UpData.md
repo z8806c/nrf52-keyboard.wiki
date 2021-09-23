@@ -49,11 +49,11 @@
 <ul>
 <li>参照蓝牙固件更新教程先刷入蓝牙引导文件
 
-[nrf52_bootloader](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-5b0a87ba98dc27621158/nrf52_bootloader.hex)</code>(勾选擦拭蓝牙固件)</li>
+[nrf52_bootloader](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_bootloader.hex)</code>(勾选擦拭蓝牙固件)</li>
 
 <li>再刷入蓝牙核心文件
 
-[HHKB_V3固件](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-5b0a87ba98dc27621158/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)</li>
+[HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)</li>
 
 </ul>
 </li>
