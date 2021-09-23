@@ -35,23 +35,23 @@
 # 故障排除
 
 
-### 固件异常重置蓝牙固件。
+#### 固件异常重置蓝牙固件。
 
 > 参照蓝牙固件更新教程先刷入蓝牙引导文件
 > [nrf52_bootloader](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_bootloader.hex)</code>(勾选擦拭蓝牙固件)。
 > 再刷入蓝牙核心文件
 > [HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)
 
-### 配置工具无法识别键盘
+#### 配置工具无法识别键盘
 > 必须开启客户端：[lkb-configurator-server](https://eyun.baidu.com/s/3c3X2Zmw)
 
-### 按下CapsLock后，指示灯也会亮起
+#### 按下CapsLock后，指示灯也会亮起
 > 这是正常现象。按下CapsLock后，灯的状态改变了，所有的灯都会亮起5秒，这也就包括了指示灯。
 
-### 指示灯忽然亮起变为白色，然后迅速变成蓝色
+#### 指示灯忽然亮起变为白色，然后迅速变成蓝色
 > 这是蓝牙信号不好的原因
 
-### 如何改善蓝牙连接稳定性
+#### 如何改善蓝牙连接稳定性
 * 蓝牙的信号可能受到多方面因素的影响。你可以尝试以下方法来改善蓝牙信号：
 * 将键盘和主机尽可能的靠近
 * 降低2.4GHZ的WiFi的发射功率
