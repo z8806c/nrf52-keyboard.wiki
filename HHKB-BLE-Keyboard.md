@@ -7,13 +7,13 @@
 
 
 # 配置键盘与更改按键配置
-方式一：在线配置
-https://keyboard.lotlab.org/
-(先看帮助,安装对应的本地服务器)。
+> 方式一：在线配置
+> https://keyboard.lotlab.org/
+> (先看帮助,安装对应的本地服务器)。
 
-方式二：本地配置工具
-[Lkb_configurator](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/lkb_configurator_setup_1.0.2.0.exe)
-(无需网络,仅支持WIN)。
+> 方式二：本地配置工具
+> [Lkb_configurator](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/lkb_configurator_setup_1.0.2.0.exe)
+> (无需网络,仅支持WIN)。
 
 # 系统功能按键说明
 在没有USB接入时，按键空闲15秒进入慢速扫描状态，600秒自动进入休眠。
