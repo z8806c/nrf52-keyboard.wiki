@@ -1,9 +1,9 @@
 # 蓝牙固件更新教程
 <ol>
 
-<li>打开烧录工具</li>
+<li>打开烧录工具<ul>
 
-[wch_nrf_burner.exe](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/wch_nrf_burner_setup_1.2.1.1.exe)
+[wch_nrf_burner.exe](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/wch_nrf_burner_setup_1.2.1.1.exe)</ul>
 <li>直接通过USB连接键盘。<ul>
 
 <li>选择配置文件，一般为<code>nRF54系列(CH554)</code></li>
