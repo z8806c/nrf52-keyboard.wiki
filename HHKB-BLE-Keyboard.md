@@ -12,7 +12,7 @@ https://keyboard.lotlab.icu/
 (先看帮助,安装对应的本地服务器)
 
 方式二：本地配置工具
-[Lkb_configurator](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-2bf4127f3da974243161/lkb_configurator_setup_1.0.2.0.exe)
+[Lkb_configurator](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/lkb_configurator_setup_1.0.2.0.exe)
 (无需网络,仅支持WIN)
 
 # 系统功能按键说明
