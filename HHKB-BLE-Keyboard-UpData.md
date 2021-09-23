@@ -1,7 +1,7 @@
 # 蓝牙固件更新教程
 <ol>
 
-<li>打开烧录工具</ul>
+<li>打开烧录工具</li>
 
 [wch_nrf_burner.exe](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/wch_nrf_burner_setup_1.2.1.1.exe)
 <li>直接通过USB连接键盘。<ul>
@@ -38,7 +38,7 @@
 
 
 # USB固件更新教程
-<li>警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB</li>
+### 警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB
 
 # 故障排除
 
