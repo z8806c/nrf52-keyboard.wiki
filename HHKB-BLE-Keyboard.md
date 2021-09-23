@@ -15,6 +15,8 @@
 > [Lkb_configurator](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/lkb_configurator_setup_1.0.2.0.exe)
 > (无需网络,仅支持WIN)。
 
+> [HHKB原版配列JSON](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/Tool/HHKB%E5%8E%9F%E7%89%88%E9%85%8D%E5%88%97.json)
+
 # 系统功能按键说明
 在没有USB接入时，按键空闲15秒进入慢速扫描状态，600秒自动进入休眠。
 自动休眠后按任意按键即可唤醒；手动休眠后需要组合键开机，插入USB也可以唤醒设备。
