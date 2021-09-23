@@ -23,7 +23,7 @@
 
 <li>
 
-[HHKB_V4固件(增加多设备切换)](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-aa9689d787373f7ecf62/nrf52_kbd_sign_with_sd.hex)</li>
+[HHKB_V4固件(增加多设备切换)](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/nrf52_kbd_sign_with_sd.hex)</li>
 
 </ul>
 </li>
