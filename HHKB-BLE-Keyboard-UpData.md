@@ -19,7 +19,7 @@
 
 <li>
 
-[HHKB_V3固件](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-5b0a87ba98dc27621158/nrf52_kbd_sign_with_sd.hex)</li>
+[HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</li>
 
 <li>
 
