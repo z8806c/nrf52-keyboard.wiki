@@ -2,9 +2,10 @@
 <ol>
 
 <li>打开烧录工具<ul>
+<li>
 
 [wch_nrf_burner.exe](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/wch_nrf_burner_setup_1.2.1.1.exe) 
-</ul>
+</li></ul>
 
 
 
