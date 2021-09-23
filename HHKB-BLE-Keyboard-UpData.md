@@ -1,54 +1,36 @@
-
-
 # 蓝牙固件更新教程
-<ol>
+1. 打开烧录工具。
+[wch_nrf_burner.exe](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/wch_nrf_burner_setup_1.2.1.1.exe) 
 
-<li>打开烧录工具。
+2. 直接通过USB连接键盘。
 
-* [wch_nrf_burner.exe](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/wch_nrf_burner_setup_1.2.1.1.exe) 
+> * 选择配置文件，一般为<code>nRF54系列(CH554)。</code>
 
+> * 刷新当前设备列表，并下拉选择连接的键盘。
 
+> * 当前设备列表中<code>CMSIS-DAP - HTKB Rev.0</code> 选项。
 
+3. 在“蓝牙固件”栏选择蓝牙核心固件，hex文件(刷入其中一个)。
 
-<li>直接通过USB连接键盘。<ul>
-<li>选择配置文件，一般为<code>nRF54系列(CH554)。</code></li>
-<li>刷新当前设备列表，并下拉选择连接的键盘。</li>
-<li>当前设备列表中<code>CMSIS-DAP - HTKB Rev.0</code> 选项。</li>
-</li></ul>
+> * [HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)
 
+> * [HHKB_V4固件(增加多设备切换)](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/nrf52_kbd_sign_with_sd.hex)
 
+4. 点击烧录按钮，等待烧录完成即可。
 
+5. 如传输出错导致更新失败，重新烧录即可。
 
-
-
-
-
-<li>在“蓝牙固件”栏选择蓝牙核心固件，hex文件(刷入其中一个)。
-<ul>
-
-<li>
-
-[HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</li>
-
-<li>
-
-[HHKB_V4固件(增加多设备切换)](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/nrf52_kbd_sign_with_sd.hex)</li>
-
-</ul>
-</li>
-
-<li>点击烧录按钮，等待烧录完成即可。</li>
-<li>如传输出错导致更新失败，重新烧录即可。</li>
-<li>烧录完成后，在当前设备列表中查看固件版本号，确认是否刷入成功。</li>
+6. 烧录完成后，在当前设备列表中查看固件版本号，确认是否刷入成功。
 
 
 ![刷入成功](https://github.com/z8806c/nrf52-keyboard/releases/download/untagged-fe3170baf1db0766387a/HHKB_V4.png)
 
-</ol>
 
 
 # USB固件更新教程
-### 警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB。
+
+> 警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB。
+
 
 # 故障排除
 
@@ -56,15 +38,9 @@
 
 ### 刷入错误固件或固件出现异常。
 
-<ol>
-<li>参照蓝牙固件更新教程先刷入蓝牙引导文件。
+> 参照蓝牙固件更新教程先刷入蓝牙引导文件
+> [nrf52_bootloader](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_bootloader.hex)</code>(勾选擦拭蓝牙固件)。
+> 再刷入蓝牙核心文件
+> [HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)
 
-[nrf52_bootloader](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_bootloader.hex)</code>(勾选擦拭蓝牙固件)</li>
-
-<li>再刷入蓝牙核心文件。
-
-[HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)</li>
-
-</li>
-</ol>
-
+### 重置USB固件
