@@ -44,4 +44,11 @@
 > [HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)
 
 ### 配置工具无法识别键盘
-1. 必须开启客户端：[lkb-configurator-server](https://eyun.baidu.com/s/3c3X2Zmw)
+> 必须开启客户端：[lkb-configurator-server](https://eyun.baidu.com/s/3c3X2Zmw)
+
+### 如何判断我的设备是否支持蓝牙4.0
+> 若您在使用手机。如果您的手机使用的是Android5.0及以上系统，或 iOS 7 及以上系统，或 Windows Mobile 10系统，则应当支持蓝牙4.0。
+
+> 若您在您的计算机上使用Windows。请查看您的设备管理器，寻找“蓝牙 LE”相关字样的设备。建议使用最新版Windows以增加蓝牙使用体验。
+
+> MacOS应该支持，但没有实体设备测试。有报告称MacOS蓝牙电量无法正常显示。
