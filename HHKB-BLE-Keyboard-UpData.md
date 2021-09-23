@@ -37,7 +37,7 @@
 #### 键盘不明原因异常。
 > 尝试关闭打开开关一次。
 
-#### 固件异常重置蓝牙固件。
+#### 固件异常可烧录完整固件。
 
 > 参照蓝牙固件更新教程先刷入蓝牙引导文件
 > [nrf52_bootloader](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_bootloader.hex)</code>(勾选擦拭蓝牙固件)。
