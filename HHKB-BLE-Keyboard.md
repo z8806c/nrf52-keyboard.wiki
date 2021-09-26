@@ -17,6 +17,9 @@
 
 > [HHKB原版配列(另存为JSON文件)](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/Tool/HHKB%E5%8E%9F%E7%89%88%E9%85%8D%E5%88%97.json)
 
+> [HHKB右下角增加方向键(另存为JSON文件)](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/Tool/HHKB(%E5%8F%B3%E4%B8%8B%E8%A7%92%E5%A2%9E%E5%8A%A0%E6%96%B9%E5%90%91%E9%94%AE).json)
+
+
 # 系统功能按键说明
 在没有USB接入时，按键空闲15秒进入慢速扫描状态，600秒自动进入休眠。
 自动休眠后按任意按键即可唤醒；手动休眠后需要组合键开机，插入USB也可以唤醒设备。
