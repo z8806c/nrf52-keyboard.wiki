@@ -29,7 +29,11 @@
 
 # USB固件更新教程
 
-> 警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB。[USB固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/ch554.bin)
+> 警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB。
+
+> [WCHISPTool_Setup工具](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/WCHISPTool_Setup.exe) 
+
+> [USB固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/ch554.bin)
 
 
 # 故障排除
