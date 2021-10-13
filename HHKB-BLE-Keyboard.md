@@ -12,7 +12,7 @@
 > (先看帮助,安装对应的本地服务器)。
 
 > 方式二：本地配置工具
-> [Lkb_configurator](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/lkb_configurator_setup_1.0.2.0.exe)
+> Lkb_configurator 链接: https://pan.baidu.com/s/1GAm2mPmisB8WdvJe9j9M2A 提取码: bavg
 > (无需网络,仅支持WIN)。
 
 > [HHKB原版配列(另存为JSON文件)](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/Tool/HHKB%E5%8E%9F%E7%89%88%E9%85%8D%E5%88%97.json)
