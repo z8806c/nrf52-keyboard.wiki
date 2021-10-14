@@ -31,10 +31,9 @@
 
 > 警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB。
 
-> [WCHISPTool_Setup工具](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/WCHISPTool_Setup.exe) 
+> [WCHISPTool_Setup工具](https://pan.baidu.com/s/1glzSDldR010MtHHKWSY6Kw)    提取码: dpih
 
-> [USB固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V4/ch554.bin)
-
+> [USB固件](https://pan.baidu.com/s/1gk59MYl2CuWmBwX6CD3eLw)    提取码: 6rrk
 
 # 故障排除
 
