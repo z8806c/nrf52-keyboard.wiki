@@ -1,6 +1,6 @@
 # 蓝牙固件更新教程
 1. 打开烧录工具。
-[wch_nrf_burner.exe](https://pan.baidu.com/s/1f6-3tR9dTg990eGxrQmPkA)  提取码: kc8z
+[wch_nrf_burner.exe](https://pan.baidu.com/s/1f6-3tR9dTg990eGxrQmPkA)    提取码: kc8z
 
 2. 直接通过USB连接键盘。
 
