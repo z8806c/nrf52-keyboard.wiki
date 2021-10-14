@@ -1,4 +1,4 @@
-# 蓝牙固件更新教程
+# 蓝牙固件更新教程（[全部工具下载](https://pan.baidu.com/s/1JumXnAZfIwT9_hsHd5I41A)  提取码: e29j）
 1. 打开烧录工具。
 [wch_nrf_burner.exe](https://pan.baidu.com/s/1f6-3tR9dTg990eGxrQmPkA)    提取码: kc8z
 
