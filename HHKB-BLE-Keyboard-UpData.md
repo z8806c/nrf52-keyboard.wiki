@@ -43,9 +43,10 @@
 #### 固件异常可烧录完整固件。
 
 > 参照蓝牙固件更新教程先刷入蓝牙引导文件
-> [nrf52_bootloader](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_bootloader.hex)</code>(勾选擦拭蓝牙固件)。
+> [nrf52_bootloader](https://pan.baidu.com/s/1elmdZQS_iExPTDkTH5idLg)  提取码: v6n5  </code>(勾选擦拭蓝牙固件)。
+
 > 再刷入蓝牙核心文件
-> [HHKB_V3固件](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/HHKB_V3/nrf52_kbd_sign_with_sd.hex)</code>(不勾选擦拭蓝牙固件)
+> [HHKB_V3固件](https://pan.baidu.com/s/1eTXSscEAJIn6yzArY18GDg)    提取码: s1c4  </code>(不勾选擦拭蓝牙固件)
 
 #### 配置工具无法识别键盘
 > 必须开启客户端：[lkb-configurator-server](https://eyun.baidu.com/s/3c3X2Zmw)
