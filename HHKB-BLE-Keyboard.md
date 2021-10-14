@@ -15,9 +15,9 @@
 > [Lkb_configurator](https://pan.baidu.com/s/1GAm2mPmisB8WdvJe9j9M2A) 提取码: bavg
 > (无需网络,仅支持WIN)。
 
-> [HHKB原版配列(另存为JSON文件)](https://pan.baidu.com/s/1uQCPcqeg9yVqjREg7F4T_A)提取码: fcmg
+> [HHKB原版配列](https://pan.baidu.com/s/1uQCPcqeg9yVqjREg7F4T_A)提取码: fcmg
 
-> [HHKB右下角增加方向键(另存为JSON文件)](https://game-1253585056.cos.ap-guangzhou.myqcloud.com/Tool/HHKB(%E5%8F%B3%E4%B8%8B%E8%A7%92%E5%A2%9E%E5%8A%A0%E6%96%B9%E5%90%91%E9%94%AE).json)
+> [HHKB右下角增加方向键](https://pan.baidu.com/s/1XI4zwfIgEqUYo7E6aOHhaQ)提取码: dr8b
 
 
 # 系统功能按键说明
