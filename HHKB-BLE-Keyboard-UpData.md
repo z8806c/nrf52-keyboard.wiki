@@ -31,9 +31,9 @@
 
 > 警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB。
 
-> [WCHISPTool_Setup工具](https://pan.baidu.com/s/1glzSDldR010MtHHKWSY6Kw)
+> [WCHISPTool_Setup工具](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/WCHISPTool_Setup.exe)
 
-> [USB固件](https://pan.baidu.com/s/1gk59MYl2CuWmBwX6CD3eLw)
+> [USB固件](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB_V4/ch554.bin)
 
 # 故障排除
 
@@ -43,10 +43,10 @@
 #### 固件异常可烧录完整固件。
 
 > 参照蓝牙固件更新教程先刷入蓝牙引导文件
-> [nrf52_bootloader](https://pan.baidu.com/s/1elmdZQS_iExPTDkTH5idLg)  </code>(勾选擦拭蓝牙固件)。
+> [nrf52_bootloader](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB_V3/nrf52_bootloader.hex)  </code>(勾选擦拭蓝牙固件)。
 
 > 再刷入蓝牙核心文件
-> [HHKB_V3固件](https://pan.baidu.com/s/1eTXSscEAJIn6yzArY18GDg)   </code>(不勾选擦拭蓝牙固件)
+> [HHKB_V3固件](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB_V3/nrf52_kbd_sign_with_sd.hex)   </code>(不勾选擦拭蓝牙固件)
 
 #### 配置工具无法识别键盘
 > 必须开启客户端：[lkb-configurator-server](https://eyun.baidu.com/s/3c3X2Zmw)
