@@ -1,4 +1,4 @@
-# 键盘描述（[全部工具下载](cloud.tencent.com/?fromSource=gwzcw.234976.234976.234976)）
+# 键盘描述（[全部工具下载](https://github.com/z8806c/nrf52-keyboard/tree/master/tool)）
 - 5 x 14 的60%键盘
 - 一个Caps灯和一个RGB状态指示灯
 - Type-C接口
