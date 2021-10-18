@@ -12,7 +12,7 @@
 
 3. 在“蓝牙固件”栏选择蓝牙核心固件，hex文件(刷入其中一个)。
 
-> * [HHKB_V3固件](https://pan.baidu.com/s/1eTXSscEAJIn6yzArY18GDg)
+> * [HHKB_V3固件](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB_V3/nrf52_kbd_sign_with_sd.hex)
 
 > * [HHKB_V4固件(增加多设备切换)](https://pan.baidu.com/s/1hcjGr_0Cj4ODXv6Pl47Eyg)
 
