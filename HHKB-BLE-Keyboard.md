@@ -17,7 +17,7 @@
 
 > [HHKB原版配列](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB%E5%8E%9F%E7%89%88%E9%85%8D%E5%88%97.json) 
 
-> [HHKB右下角增加方向键](https://github.com/z8806c/nrf52-keyboard/blob/master/tool/HHKB-%E4%B8%AA%E4%BA%BA%E4%B9%A0%E6%83%AF.json) 
+> [HHKB右下角增加方向键](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB-%E4%B8%AA%E4%BA%BA%E4%B9%A0%E6%83%AF.json) 
 
 
 # 系统功能按键说明
