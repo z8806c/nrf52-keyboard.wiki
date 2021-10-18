@@ -1,6 +1,6 @@
-# 蓝牙固件更新教程（[全部工具下载](https://pan.baidu.com/s/1JumXnAZfIwT9_hsHd5I41A)  提取码: e29j）
+# 蓝牙固件更新教程（[全部工具下载](https://github.com/z8806c/nrf52-keyboard/tree/master/tool)）
 1. 打开烧录工具。
-[wch_nrf_burner.exe](https://pan.baidu.com/s/1f6-3tR9dTg990eGxrQmPkA)    提取码: kc8z
+[wch_nrf_burner.exe](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/wch_nrf_burner_setup_1.2.1.1.exe)
 
 2. 直接通过USB连接键盘。
 
@@ -12,9 +12,9 @@
 
 3. 在“蓝牙固件”栏选择蓝牙核心固件，hex文件(刷入其中一个)。
 
-> * [HHKB_V3固件](https://pan.baidu.com/s/1eTXSscEAJIn6yzArY18GDg)   提取码: s1c4 
+> * [HHKB_V3固件](https://pan.baidu.com/s/1eTXSscEAJIn6yzArY18GDg)
 
-> * [HHKB_V4固件(增加多设备切换)](https://pan.baidu.com/s/1hcjGr_0Cj4ODXv6Pl47Eyg)   提取码: ckuw
+> * [HHKB_V4固件(增加多设备切换)](https://pan.baidu.com/s/1hcjGr_0Cj4ODXv6Pl47Eyg)
 
 4. 点击烧录按钮，等待烧录完成即可。
 
@@ -31,9 +31,9 @@
 
 > 警示: 出厂后一般不需要更新USB固件,非必要请勿更新USB。
 
-> [WCHISPTool_Setup工具](https://pan.baidu.com/s/1glzSDldR010MtHHKWSY6Kw)    提取码: dpih
+> [WCHISPTool_Setup工具](https://pan.baidu.com/s/1glzSDldR010MtHHKWSY6Kw)
 
-> [USB固件](https://pan.baidu.com/s/1gk59MYl2CuWmBwX6CD3eLw)    提取码: 6rrk
+> [USB固件](https://pan.baidu.com/s/1gk59MYl2CuWmBwX6CD3eLw)
 
 # 故障排除
 
@@ -43,10 +43,10 @@
 #### 固件异常可烧录完整固件。
 
 > 参照蓝牙固件更新教程先刷入蓝牙引导文件
-> [nrf52_bootloader](https://pan.baidu.com/s/1elmdZQS_iExPTDkTH5idLg)  提取码: v6n5  </code>(勾选擦拭蓝牙固件)。
+> [nrf52_bootloader](https://pan.baidu.com/s/1elmdZQS_iExPTDkTH5idLg)  </code>(勾选擦拭蓝牙固件)。
 
 > 再刷入蓝牙核心文件
-> [HHKB_V3固件](https://pan.baidu.com/s/1eTXSscEAJIn6yzArY18GDg)    提取码: s1c4  </code>(不勾选擦拭蓝牙固件)
+> [HHKB_V3固件](https://pan.baidu.com/s/1eTXSscEAJIn6yzArY18GDg)   </code>(不勾选擦拭蓝牙固件)
 
 #### 配置工具无法识别键盘
 > 必须开启客户端：[lkb-configurator-server](https://eyun.baidu.com/s/3c3X2Zmw)
