@@ -12,12 +12,12 @@
 > (先看帮助,安装对应的本地服务器)。
 
 > 方式二：本地配置工具
-> [Lkb_configurator](https://pan.baidu.com/s/1GAm2mPmisB8WdvJe9j9M2A) 提取码: bavg
+> [Lkb_configurator](https://github.com/z8806c/nrf52-keyboard/blob/master/tool/lkb_configurator_setup_1.0.2.0.exe) 
 > (无需网络,仅支持WIN)。
 
-> [HHKB原版配列](https://pan.baidu.com/s/1uQCPcqeg9yVqjREg7F4T_A) 提取码: fcmg
+> [HHKB原版配列](https://github.com/z8806c/nrf52-keyboard/blob/master/tool/HHKB%E5%8E%9F%E7%89%88%E9%85%8D%E5%88%97.json) 
 
-> [HHKB右下角增加方向键](https://pan.baidu.com/s/1StpPX4ZDHXOg_95K9rZCJA) 提取码: 7qu3
+> [HHKB右下角增加方向键](https://github.com/z8806c/nrf52-keyboard/blob/master/tool/HHKB-%E4%B8%AA%E4%BA%BA%E4%B9%A0%E6%83%AF.json) 
 
 
 # 系统功能按键说明
