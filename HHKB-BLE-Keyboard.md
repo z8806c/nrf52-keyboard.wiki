@@ -15,9 +15,9 @@
 > [Lkb_configurator](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/lkb_configurator_setup_1.0.2.0.exe) 
 > (无需网络,仅支持WIN)。
 
-> [HHKB原版配列](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB%E5%8E%9F%E7%89%88%E9%85%8D%E5%88%97.json(%E4%B8%8B%E8%BD%BD%E5%90%8E%E5%88%A0%E9%99%A4%E6%88%91)) 
+> [HHKB原版配列](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB%E5%8E%9F%E7%89%88%E9%85%8D%E5%88%97.json) 
 
-> [HHKB右下角增加方向键](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB-%E4%B8%AA%E4%BA%BA%E4%B9%A0%E6%83%AF.json(%E4%B8%8B%E8%BD%BD%E5%90%8E%E5%88%A0%E9%99%A4%E6%88%91)) 
+> [HHKB右下角增加方向键](https://raw.githubusercontent.com/z8806c/nrf52-keyboard/master/tool/HHKB-%E4%B8%AA%E4%BA%BA%E4%B9%A0%E6%83%AF.json) 
 
 
 # 系统功能按键说明
